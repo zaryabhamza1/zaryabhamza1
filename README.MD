@@ -1,36 +1,42 @@
-<h1 align="center">Hi 👋, I'm Abid Ali</h1>
-<h3 align="center">A passionate Flutter Developer from Pakistan</h3>
+<h1 align="center">Hi 👋, I'm Zaryab Hamza</h1>
+<h3 align="center">A passionate Flutter Developer & Mobile App Creator from Pakistan</h3>
 
 ---
 
 ### 🚀 About Me
-- 🔭 Currently working on **Flutter**
-- 🌱 Learning **Backend Development**
-- 💬 Ask me about **Flutter, Firebase, REST APIs**
-- 📫 Reach me at **techfista39@gmail.com**
-- ⚡ Fun fact: *I'm coming into my teen developer journey 🚀*
+- 🔭 Currently working on **Flutter & Mobile App Development**
+- 🌱 Learning **Backend Development & Cloud Technologies**
+- 💬 Ask me about **Flutter, Firebase, REST APIs, and Full App Development**
+- 📫 Reach me at **zaryabhamza1122@gmail.com**
+- ⚡ Fun fact: *I love building apps that solve real-world problems*
 
 ---
 
 ### 🌐 Connect with Me
 <p align="center">
-  <a href="https://github.com/Abid32022">
+  <a href="https://www.fiverr.com/s/bd6eKPa">
+    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white"/>
+  </a>
+  <a href="https://www.fiverr.com/s/WEWoKl5">
+    <img src="https://img.shields.io/badge/Fiverr-2-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white"/>
+  </a>
+  <a href="https://www.upwork.com/freelancers/~01fb4753d4b39923c5?mp_source=share">
+    <img src="https://img.shields.io/badge/Upwork-6FBD44?style=for-the-badge&logo=upwork&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/dir-tek-773434346">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://dir-tek-software-company.web.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+  </a>
+  <a href="https://github.com/zaryabhamza1">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/abidali.abid.733?igsh=eGh2cXBqcjd4aHU1">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://www.facebook.com/abidali.abid.733?mibextid=ZbWKwL">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-  </a>
-  <a href="https://twitter.com/axiftaj">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-### 🛠️ Languages & Tools
+### 🛠️ Skills & Tools
 <p align="center">
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
@@ -42,15 +48,30 @@
 
 ---
 
+### 🚀 Featured Projects
+<p align="center">
+  <a href="https://github.com/zaryabhamza1/E-commerce-App">
+    <img src="https://raw.githubusercontent.com/zaryabhamza1/E-commerce-App/main/assets/demo.png" alt="E-commerce App" height="120px"/>
+  </a>
+  <a href="https://github.com/zaryabhamza1/AI-Chat-Bot-App">
+    <img src="https://raw.githubusercontent.com/zaryabhamza1/AI-Chat-Bot-App/main/assets/demo.png" alt="AI Chatbot App" height="120px"/>
+  </a>
+  <a href="https://github.com/zaryabhamza1/Complete-Dating-App">
+    <img src="https://raw.githubusercontent.com/zaryabhamza1/Complete-Dating-App/main/assets/demo.png" alt="Dating App" height="120px"/>
+  </a>
+</p>
+
+---
+
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abid32022&show_icons=true&theme=tokyonight" alt="Abid's GitHub stats" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abid32022&layout=compact&theme=tokyonight" alt="Top Langs" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=zaryabhamza1&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaryabhamza1&layout=compact&theme=tokyonight" alt="Top Languages" height="180px"/>
 </p>
 
 ---
 
 ### ✨ Profile Visitors
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Abid32022&style=for-the-badge&color=blue" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=zaryabhamza1&style=for-the-badge&color=blue" alt="Profile Views"/>
 </p>
